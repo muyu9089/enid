@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "reviewer": "parent visual inspection of labeled look-directions sheet",
+  "source": "run/qa/look-directions.png",
+  "overall": "pass_with_accepted_warnings",
+  "directions": [
+    {"direction": "000", "expected": "up", "verdict": "pass", "observed": "front-facing upward gaze", "horizontal_evidence": "head remains centered with no left/right turn", "vertical_evidence": "pupils and chin lift upward", "reason": "Cardinal up is readable at normal size."},
+    {"direction": "022.5", "expected": "up-right", "verdict": "pass", "observed": "up-right three-quarter gaze", "horizontal_evidence": "face and pupils shift toward screen-right", "vertical_evidence": "eyes sit high and head is slightly lifted", "reason": "Intermediate direction follows from up toward right."},
+    {"direction": "045", "expected": "up-right", "verdict": "pass", "observed": "clear up-right gaze", "horizontal_evidence": "nose and visible face surface angle to screen-right", "vertical_evidence": "eye line remains lifted", "reason": "Diagonal is readable and in the correct quadrant."},
+    {"direction": "067.5", "expected": "up-right", "verdict": "pass", "observed": "rightward gaze with slight upward bias", "horizontal_evidence": "head and pupils face screen-right", "vertical_evidence": "eye line remains slightly above neutral", "reason": "Transition into right cardinal remains coherent."},
+    {"direction": "090", "expected": "right", "verdict": "pass", "observed": "screen-right side gaze", "horizontal_evidence": "nose, pupils, and face profile point to screen-right", "vertical_evidence": "gaze is near level, not up or down", "reason": "Cardinal right is unmistakable."},
+    {"direction": "112.5", "expected": "down-right", "verdict": "pass", "observed": "down-right gaze", "horizontal_evidence": "face remains turned screen-right", "vertical_evidence": "pupils and eyelids drop below neutral", "reason": "Correct quadrant after right cardinal."},
+    {"direction": "135", "expected": "down-right", "verdict": "pass", "observed": "clear down-right gaze", "horizontal_evidence": "right-facing head orientation remains visible", "vertical_evidence": "head and eyes are downcast", "reason": "Diagonal remains readable."},
+    {"direction": "157.5", "expected": "down-right", "verdict": "pass", "observed": "mostly down with rightward bias", "horizontal_evidence": "face still turns slightly to screen-right", "vertical_evidence": "eyes are downcast", "reason": "Transition into down cardinal remains in the correct quadrant."},
+    {"direction": "180", "expected": "down", "verdict": "pass", "observed": "front-facing downward gaze", "horizontal_evidence": "head returns centered with no left/right bias", "vertical_evidence": "closed/downcast eyes and lowered head", "reason": "Cardinal down is clear."},
+    {"direction": "202.5", "expected": "down-left", "verdict": "pass", "observed": "down-left gaze", "horizontal_evidence": "face begins turning to screen-left", "vertical_evidence": "eyes remain downcast", "reason": "Correct quadrant after down cardinal."},
+    {"direction": "225", "expected": "down-left", "verdict": "pass", "observed": "clear down-left gaze", "horizontal_evidence": "nose and face turn toward screen-left", "vertical_evidence": "head and eyelids remain lowered", "reason": "Diagonal is readable."},
+    {"direction": "247.5", "expected": "down-left", "verdict": "warning", "observed": "down-left gaze with a stronger step into the left profile", "horizontal_evidence": "face and nose point screen-left", "vertical_evidence": "eyes remain downcast", "reason": "Direction is correct, but continuity report flags the following 247.5->270 difference as a local outlier."},
+    {"direction": "270", "expected": "left", "verdict": "pass", "observed": "screen-left side gaze", "horizontal_evidence": "nose and profile point to screen-left", "vertical_evidence": "gaze is near level, not up or down", "reason": "Cardinal left is unmistakable."},
+    {"direction": "292.5", "expected": "up-left", "verdict": "pass", "observed": "up-left gaze", "horizontal_evidence": "head remains turned screen-left", "vertical_evidence": "eyes lift above neutral", "reason": "Correct quadrant after left cardinal."},
+    {"direction": "315", "expected": "up-left", "verdict": "pass", "observed": "clear up-left gaze", "horizontal_evidence": "screen-left profile is preserved", "vertical_evidence": "pupils and chin lift upward", "reason": "Diagonal remains readable."},
+    {"direction": "337.5", "expected": "up-left", "verdict": "warning", "observed": "up-left side gaze returning toward the upward front pose", "horizontal_evidence": "face still points screen-left", "vertical_evidence": "eyes and nose angle upward", "reason": "Direction is correct, but continuity report flags 337.5->000 as a local outlier due to side profile returning to front-up."}
+  ],
+  "accepted_warnings": [
+    "247.5->270 local outlier: labeled view remains in the correct down-left to left progression.",
+    "337.5->000 local outlier and area ratio: labeled view remains up-left, and the transition returns naturally to front-facing up without wrong quadrant or reversal."
+  ]
+}

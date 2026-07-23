@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "pet_id": "silver-academy-emma",
+  "display_name": "Silver Academy Emma",
+  "completed_at": "2026-07-22T23:10:00+08:00",
+  "status": "packaged",
+  "final_spritesheet": "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/final/spritesheet-extended.webp",
+  "final_spritesheet_sha256": "971b35529bbf4fbdce3447648c258d3d269ef4be916d95012953084a36d1ca29",
+  "validation": "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/final/validation-extended.json",
+  "chroma_despill": "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/qa/chroma-despill-extended.json",
+  "contact_sheet": "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/qa/contact-sheet.png",
+  "extended_contact_sheet": "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/qa/contact-sheet-extended.png",
+  "direction_sheet": "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/qa/look-directions.png",
+  "continuity_report": "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/qa/look-continuity.json",
+  "blind_verdicts": [
+    "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/qa/direction-blind-verdicts-1.json",
+    "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/qa/direction-blind-verdicts-2.json",
+    "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/qa/direction-blind-verdicts-3.json"
+  ],
+  "blind_consensus": "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/qa/direction-blind-verdicts.json",
+  "blind_validation": "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/qa/direction-blind-validation.json",
+  "direction_semantics": "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/qa/direction-semantics.json",
+  "blind_review_resolution": "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/qa/blind-review-resolution.json",
+  "final_visual_qa": "D:/Project/emma/codex-pet-runs/silver-academy-emma/run/qa/final-visual-qa.json",
+  "package": {
+    "directory": "C:/Users/Administrator/.codex/pets/silver-academy-emma",
+    "pet_json": "C:/Users/Administrator/.codex/pets/silver-academy-emma/pet.json",
+    "spritesheet": "C:/Users/Administrator/.codex/pets/silver-academy-emma/spritesheet.webp",
+    "spriteVersionNumber": 2,
+    "spritesheetPath": "spritesheet.webp"
+  },
+  "verification": {
+    "blind_direction_validation_ok": true,
+    "atlas_validation_ok": true,
+    "installed_atlas_validation_ok": true,
+    "chroma_despill_ok": true,
+    "requires_regeneration": false
+  },
+  "notes": [
+    "Jumping motion was deterministically smoothed by lowering airborne frames inside their cells; max center jump improved from 34.0px to 22.0px and average center jump improved from 18.6px to 12.6px.",
+    "Blind direction consensus matched the hidden answer key with no warnings.",
+    "Continuity outliers at 247.5->270 and 337.5->000 were accepted after labeled visual review because the ordered loop has no wrong quadrant or reversal."
+  ]
+}

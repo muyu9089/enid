@@ -1,0 +1,82 @@
+{
+  "file": "D:\\Project\\emma\\codex-pet-runs\\silver-academy-emma\\run\\final\\spritesheet-extended.webp",
+  "size": [
+    1536,
+    2288
+  ],
+  "mode": "RGBA",
+  "transparent_rgb_residue_pixels": 0,
+  "success_cells": [
+    {
+      "column": 0,
+      "nontransparent_pixels": 10330,
+      "bbox": [
+        60,
+        5,
+        132,
+        203
+      ]
+    },
+    {
+      "column": 1,
+      "nontransparent_pixels": 12525,
+      "bbox": [
+        43,
+        0,
+        148,
+        198
+      ]
+    },
+    {
+      "column": 2,
+      "nontransparent_pixels": 12370,
+      "bbox": [
+        23,
+        5,
+        169,
+        203
+      ]
+    },
+    {
+      "column": 3,
+      "nontransparent_pixels": 12706,
+      "bbox": [
+        42,
+        5,
+        150,
+        203
+      ]
+    },
+    {
+      "column": 4,
+      "nontransparent_pixels": 11127,
+      "bbox": [
+        51,
+        1,
+        141,
+        199
+      ]
+    },
+    {
+      "column": 5,
+      "nontransparent_pixels": 11095,
+      "bbox": [
+        52,
+        5,
+        140,
+        203
+      ]
+    },
+    {
+      "column": 6,
+      "nontransparent_pixels": 0,
+      "bbox": null
+    },
+    {
+      "column": 7,
+      "nontransparent_pixels": 0,
+      "bbox": null
+    }
+  ],
+  "unused_success_cells_empty": true
+}

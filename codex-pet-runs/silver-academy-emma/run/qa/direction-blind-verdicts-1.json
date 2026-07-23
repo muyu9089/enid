@@ -1,0 +1,18 @@
+{
+  "pairs": [
+    {"pair": "horizontal-1", "A": "screen-left", "B": "screen-right", "reason": "A shows left-facing profile with nose and pupils to screen-left; B faces screen-right with eyes and nose shifted right."},
+    {"pair": "horizontal-2", "A": "screen-right", "B": "screen-left", "reason": "A's face and gaze turn to screen-right; B's side profile points to screen-left."},
+    {"pair": "horizontal-3", "A": "screen-right", "B": "screen-left", "reason": "A has nose and visible face surface angled right; B is a clearer left-facing side profile."},
+    {"pair": "horizontal-4", "A": "screen-left", "B": "screen-right", "reason": "A is unmistakably looking left; B is unmistakably looking right."},
+    {"pair": "horizontal-5", "A": "screen-left", "B": "screen-right", "reason": "A's nose and pupils sit to screen-left; B's head and pupils angle to screen-right."},
+    {"pair": "horizontal-6", "A": "screen-right", "B": "screen-left", "reason": "A's face is turned right while looking downward; B's face is turned left while looking downward."},
+    {"pair": "horizontal-7", "A": "screen-right", "B": "screen-left", "reason": "A keeps rightward face orientation; B keeps leftward face orientation."},
+    {"pair": "vertical-1", "A": "down", "B": "up", "reason": "A has closed/downcast eyes and lowered head; B has eyes and chin lifted upward."},
+    {"pair": "vertical-2", "A": "down", "B": "up", "reason": "A looks down-left with lowered eyelids; B looks up-right with raised gaze."},
+    {"pair": "vertical-3", "A": "up", "B": "down", "reason": "A's eyes are lifted; B's head and gaze point downward."},
+    {"pair": "vertical-4", "A": "down", "B": "up", "reason": "A has a downward gaze; B has an upward gaze."},
+    {"pair": "vertical-5", "A": "up", "B": "down", "reason": "A has an upward side gaze; B has a downcast side gaze."},
+    {"pair": "vertical-6", "A": "down", "B": "up", "reason": "A's eyelids and face angle down; B's head angle and gaze lift upward."},
+    {"pair": "vertical-7", "A": "down", "B": "up", "reason": "A looks down-left; B looks up-left."}
+  ]
+}

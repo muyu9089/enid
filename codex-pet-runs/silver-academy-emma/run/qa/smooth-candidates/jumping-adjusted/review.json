@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "frames_root": "D:\\Project\\emma\\codex-pet-runs\\silver-academy-emma\\run\\qa\\smooth-candidates\\jumping-adjusted\\frames",
+  "states": [
+    "jumping"
+  ],
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "state": "jumping",
+      "expected_frames": 5,
+      "actual_frames": 5,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "D:\\Project\\emma\\codex-pet-runs\\silver-academy-emma\\run\\qa\\smooth-candidates\\jumping-adjusted\\frames\\jumping\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 6577,
+          "bbox": [
+            58,
+            59,
+            133,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "D:\\Project\\emma\\codex-pet-runs\\silver-academy-emma\\run\\qa\\smooth-candidates\\jumping-adjusted\\frames\\jumping\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 7535,
+          "bbox": [
+            58,
+            33,
+            133,
+            201
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "D:\\Project\\emma\\codex-pet-runs\\silver-academy-emma\\run\\qa\\smooth-candidates\\jumping-adjusted\\frames\\jumping\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 7639,
+          "bbox": [
+            58,
+            20,
+            133,
+            180
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "D:\\Project\\emma\\codex-pet-runs\\silver-academy-emma\\run\\qa\\smooth-candidates\\jumping-adjusted\\frames\\jumping\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 7219,
+          "bbox": [
+            58,
+            40,
+            133,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "D:\\Project\\emma\\codex-pet-runs\\silver-academy-emma\\run\\qa\\smooth-candidates\\jumping-adjusted\\frames\\jumping\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 6423,
+          "bbox": [
+            59,
+            60,
+            132,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    }
+  ]
+}

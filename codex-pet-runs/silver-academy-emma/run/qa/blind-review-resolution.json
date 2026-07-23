@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "overall": "accepted_minor_warnings",
+  "blind_validation": "strict majority blind validation passes hard cardinal and review-gate pairs",
+  "accepted_warnings": [
+    {
+      "source": "look-continuity.json",
+      "warning": "247.5->270 diff is a local outlier",
+      "resolution": "accepted",
+      "evidence": "Both labeled frames remain in the down-left to left portion of the ordered loop; no wrong quadrant or reversal is visible."
+    },
+    {
+      "source": "look-continuity.json",
+      "warning": "337.5->000 diff and sprite area ratio are local outliers",
+      "resolution": "accepted",
+      "evidence": "337.5 is an up-left side gaze and 000 is a centered upward gaze; the larger pixel difference is expected when returning from side profile to front-up, with no semantic reversal."
+    }
+  ],
+  "requires_regeneration": false
+}

@@ -1,0 +1,18 @@
+{
+  "pairs": [
+    {"pair": "horizontal-1", "A": "screen-left", "B": "screen-right", "reason": "A is a left-looking side pose; B has the face and gaze turned right."},
+    {"pair": "horizontal-2", "A": "screen-right", "B": "screen-left", "reason": "A's visible eye and nose aim right; B's landmarks aim left."},
+    {"pair": "horizontal-3", "A": "screen-right", "B": "screen-left", "reason": "A is rightward; B is leftward."},
+    {"pair": "horizontal-4", "A": "screen-left", "B": "screen-right", "reason": "A and B are clear opposite horizontal cardinals: left then right."},
+    {"pair": "horizontal-5", "A": "screen-left", "B": "screen-right", "reason": "A's head turns left and down; B's head turns right and down."},
+    {"pair": "horizontal-6", "A": "screen-right", "B": "screen-left", "reason": "A's face opens to the right; B's face opens to the left."},
+    {"pair": "horizontal-7", "A": "screen-right", "B": "screen-left", "reason": "A is a right-facing down pose; B is a left-facing down pose."},
+    {"pair": "vertical-1", "A": "down", "B": "up", "reason": "A has downward eyelids and head; B's pupils are lifted upward."},
+    {"pair": "vertical-2", "A": "down", "B": "up", "reason": "A reads down; B reads up."},
+    {"pair": "vertical-3", "A": "up", "B": "down", "reason": "A's eye line is lifted; B's eye line is lowered."},
+    {"pair": "vertical-4", "A": "down", "B": "up", "reason": "A is down-right; B is up-right."},
+    {"pair": "vertical-5", "A": "up", "B": "down", "reason": "A shows an upward side gaze; B shows a downward side gaze."},
+    {"pair": "vertical-6", "A": "down", "B": "up", "reason": "A is down-left; B is up-left."},
+    {"pair": "vertical-7", "A": "down", "B": "up", "reason": "A's gaze points below the face center; B's gaze points above it."}
+  ]
+}

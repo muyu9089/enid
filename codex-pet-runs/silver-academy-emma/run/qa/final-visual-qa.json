@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "overall": "pass",
+  "reviewed_files": [
+    "run/qa/contact-sheet.png",
+    "run/qa/contact-sheet-extended.png",
+    "run/qa/look-directions.png",
+    "run/qa/previews",
+    "run/qa/look-continuity.json",
+    "run/final/validation-extended.json",
+    "run/qa/chroma-despill-extended.json",
+    "run/qa/direction-blind-validation.json",
+    "run/qa/direction-semantics.json"
+  ],
+  "checks": {
+    "same_character_identity": "pass",
+    "no_blank_or_wrong_frames": "pass",
+    "no_multi_character_overlap": "pass",
+    "look_directions": "pass_with_accepted_warnings",
+    "no_forbidden_detached_effects": "pass",
+    "standard_action_semantics": "pass",
+    "atlas_validation": "pass",
+    "chroma_despill": "pass",
+    "blind_direction_validation": "pass"
+  },
+  "accepted_warnings": [
+    "Standard rows use stable-slot extraction; contact sheet review confirms stable, unclipped rows.",
+    "look-continuity.json flags 247.5->270 and 337.5->000 local outliers; labeled review confirms no wrong quadrant or reversal."
+  ],
+  "repair_required": false
+}
