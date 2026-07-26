@@ -8,7 +8,7 @@ Identity: same pet in every frame: Original semi-realistic chibi academy girl pe
 Style: Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for chroma-key extraction. Style `auto`: Infer the most appropriate pet-safe style from the user request and reference images, then keep that exact style consistent across every row. User style notes: semi-realistic Q-version cartoon sprite, 3 heads tall, clean cel-shaded edges, compact full-body silhouette, stable proportions, few broad stripes, no fine hair strands, no shadows or detached effects.
 Animation continuity: keep apparent pet scale and baseline stable within the row unless the state itself intentionally changes vertical position, such as `jumping`. Move the pose within the slot instead of redrawing the pet larger or smaller frame to frame.
 
-State action: Hover jump loop: anticipation, lift, airborne peak, descent, and settle through body height.
+State action: In-place jump loop: knees bend for anticipation, legs gradually straighten into takeoff, airborne peak, landing, then knees bend again to absorb impact. Keep the character scale consistent; pose changes should come from the legs, not from resizing the model.
 
 State requirements:
 - Show the jump through pose and vertical body position only: anticipation, lift, airborne peak, descent, settle.

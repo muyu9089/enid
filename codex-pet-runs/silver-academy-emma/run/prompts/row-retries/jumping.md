@@ -4,7 +4,7 @@ Use the attached canonical base for identity and the layout guide only for spaci
 
 Keep apparent pet scale and baseline stable within the row unless the state itself intentionally changes vertical position, such as `jumping`.
 
-Action: Hover jump loop: anticipation, lift, airborne peak, descent, and settle through body height.
+Action: In-place jump loop: knees bend for anticipation, legs gradually straighten into takeoff, airborne peak, landing, then knees bend again to absorb impact. Keep the character scale consistent; pose changes should come from the legs, not from resizing the model.
 
 State requirements:
 - Show the jump through pose and vertical body position only: anticipation, lift, airborne peak, descent, settle.

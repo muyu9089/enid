@@ -4,10 +4,14 @@ Use the attached canonical base for identity and the layout guide only for spaci
 
 Keep apparent pet scale and baseline stable within the row unless the state itself intentionally changes vertical position, such as `jumping`.
 
-Action: Working loop: focused active-task processing, thinking, typing, scanning, or effortful concentration; not literal foot-running, jogging, sprinting, treadmill motion, raised knees, long steps, pumping arms, or directional travel.
+Action: Thinking/processing loop as a quiet page-flipping book action: while the model is working, the pet holds the existing blue book open, studies it carefully, lifts one page with a hand, flips it across, lets the page settle, and returns to focused reading.
 
 State requirements:
-- Show the pet actively working or processing, as if running a task: focused posture, busy hands or paws, purposeful bobbing, thinking motion, tool or prop motion only if already part of the pet identity, or other non-locomotion activity.
+- Show the pet actively thinking or processing through a calm, readable page-turning motion using the existing blue book prop.
+- The six frames should loop smoothly: open book/read, fingers catch a page, page arches mid-turn, page crosses the book, page settles, back to focused reading.
+- The final frame must be a natural continuing-reading hold, close to the first frame, so if playback stops after one pass the pet still looks like it is calmly reading.
+- Keep the motion purposeful and work-like, without turning it into ordinary idle, waiting, review, waving, or a large gesture.
+- Do not add loose papers, floating pages, text, punctuation, UI marks, or any new detached prop.
 - Do not show literal foot-running, jogging, sprinting, treadmill motion, raised knees, long steps, pumping arms, directional travel, speed lines, dust clouds, floor shadows, motion trails, or detached motion effects.
 
 One centered complete pose per invisible slot. No text, boxes, guide marks, scenery, shadows, glows, motion blur, speed lines, dust, detached effects, stray pixels, or #00FFFF colors in the pet.

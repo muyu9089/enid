@@ -59,13 +59,13 @@
       "state": "running",
       "row": 7,
       "frames": 6,
-      "purpose": "active task work or processing"
+      "purpose": "model thinking or active processing through a calm page-turning/read-a-book motion"
     },
     {
       "state": "review",
       "row": 8,
       "frames": 6,
-      "purpose": "ready or completed output review through a calm page-turning/read-a-book motion"
+      "purpose": "ready or completed output review"
     },
     {
       "state": "look-row-9",

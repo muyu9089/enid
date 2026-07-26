@@ -4,12 +4,10 @@ Use the attached canonical base for identity and the layout guide only for spaci
 
 Keep apparent pet scale and baseline stable within the row unless the state itself intentionally changes vertical position, such as `jumping`.
 
-Action: Ready-review loop as a quiet page-flipping book action: the pet holds the existing blue book open, studies it carefully, lifts one page with a hand, flips it across, lets the page settle, and returns to focused reading.
+Action: Ready-review loop: focused inspection of completed output with lean, blink, narrowed eyes, head tilt, or paw pose.
 
 State requirements:
-- Show review through a calm, readable page-turning motion using the existing blue book prop.
-- The six frames should loop smoothly: open book/read, fingers catch a page, page arches mid-turn, page crosses the book, page settles, back to focused reading.
-- Keep the motion precise and thoughtful, without turning it into ordinary idle, waiting, waving, or a large gesture.
-- Do not add loose papers, floating pages, text, punctuation, UI marks, magnifying glasses, or any new detached prop.
+- Show review through lean, blink, narrowed eyes, head tilt, or paw/hand position.
+- Do not add magnifying glasses, papers, code, UI, punctuation, symbols, or other new props unless they already exist in the base pet identity.
 
 One centered complete pose per invisible slot. No text, boxes, guide marks, scenery, shadows, glows, motion blur, speed lines, dust, detached effects, stray pixels, or #00FFFF colors in the pet.

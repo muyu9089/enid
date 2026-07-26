@@ -8,12 +8,10 @@ Identity: same pet in every frame: Original semi-realistic chibi academy girl pe
 Style: Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for chroma-key extraction. Style `auto`: Infer the most appropriate pet-safe style from the user request and reference images, then keep that exact style consistent across every row. User style notes: semi-realistic Q-version cartoon sprite, 3 heads tall, clean cel-shaded edges, compact full-body silhouette, stable proportions, few broad stripes, no fine hair strands, no shadows or detached effects.
 Animation continuity: keep apparent pet scale and baseline stable within the row unless the state itself intentionally changes vertical position, such as `jumping`. Move the pose within the slot instead of redrawing the pet larger or smaller frame to frame.
 
-State action: Ready-review loop as a quiet page-flipping book action: the pet holds the existing blue book open, studies it carefully, lifts one page with a hand, flips it across, lets the page settle, and returns to focused reading.
+State action: Ready-review loop: focused inspection of completed output with lean, blink, narrowed eyes, head tilt, or paw pose.
 
 State requirements:
-- Show review through a calm, readable page-turning motion using the existing blue book prop.
-- The six frames should loop smoothly: open book/read, fingers catch a page, page arches mid-turn, page crosses the book, page settles, back to focused reading.
-- Keep the motion precise and thoughtful, without turning it into ordinary idle, waiting, waving, or a large gesture.
-- Do not add loose papers, floating pages, text, punctuation, UI marks, magnifying glasses, or any new detached prop.
+- Show review through lean, blink, narrowed eyes, head tilt, or paw/hand position.
+- Do not add magnifying glasses, papers, code, UI, punctuation, symbols, or other new props unless they already exist in the base pet identity.
 
 Clean extraction: crisp opaque edges, safe padding, no scenery, text, guide marks, checkerboard, shadows, glows, motion blur, speed lines, dust, detached effects, stray pixels, or chroma-key colors inside the pet.
